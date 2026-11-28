@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerly — The Alvarez Household Budget</title>
+<meta name="description" content="Ledgerly: a working household budget site. Plan the month, track every dollar, and watch the savings goals grow.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/overview"><span class="brand-mark" aria-hidden="true">◐</span> Ledgerly</a>
+    <p class="brand-sub">The Alvarez household · November 2026</p>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/overview" data-nav="overview">Overview</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p>Ledgerly is a household budget planner for one fictional family, the
+  Alvarez household of four. Every figure on this site is part of their
+  November 2026 budget; nothing here is financial advice, and no real
+  person’s money is shown.</p>
+  <p><a href="#/overview">Overview</a> · <a href="#/budget">Budget</a> ·
+  <a href="#/transactions">Transactions</a> · <a href="#/goals">Savings goals</a> ·
+  <a href="#/reports">Reports</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

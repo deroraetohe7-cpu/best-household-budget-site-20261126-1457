@@ -1,0 +1,119 @@
+/* Ledgerly: warm paper theme. Forest green header, cream background,
+   amber accent. One stylesheet for every page; the phone layout stacks. */
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2c2a24;
+  background: #faf6ee;
+  line-height: 1.55;
+}
+a { color: #1e6b3a; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.topbar { background: #1e4d2e; color: #fff; }
+.topbar-in { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding-top: 14px; padding-bottom: 12px; }
+.brand { color: #fff; text-decoration: none; font-size: 26px; font-weight: 800; font-family: Georgia, serif; }
+.brand-mark { color: #f2b544; }
+.brand-sub { margin: 0; color: #cfe3d2; font-size: 14px; font-family: "Segoe UI", system-ui, sans-serif; }
+.mainnav { display: flex; flex-wrap: wrap; gap: 2px; width: 100%; margin-top: 8px; font-family: "Segoe UI", system-ui, sans-serif; }
+.mainnav a {
+  color: #d9e8dc; text-decoration: none; font-size: 15px; font-weight: 600;
+  padding: 7px 12px; border-radius: 8px 8px 0 0;
+}
+.mainnav a:hover { background: #2a633c; color: #fff; }
+.mainnav a.active { background: #faf6ee; color: #1e4d2e; }
+
+/* Page */
+h1 { font-size: 30px; line-height: 1.2; margin: 26px 0 6px; color: #1e4d2e; }
+.lede { font-size: 17px; color: #5a564a; max-width: 720px; margin: 0 0 22px; font-family: "Segoe UI", system-ui, sans-serif; }
+h2 { font-size: 21px; color: #1e4d2e; margin: 30px 0 10px; border-bottom: 2px solid #e5dcc4; padding-bottom: 6px; }
+h3 { font-size: 17px; color: #1e4d2e; margin: 18px 0 8px; }
+p, li, td, th { font-family: "Segoe UI", system-ui, sans-serif; }
+p { margin: 0 0 12px; }
+.small { font-size: 13px; color: #6d675a; }
+.source { font-size: 13px; color: #6d675a; border-top: 1px solid #e5dcc4; padding-top: 8px; margin-top: 26px; }
+
+/* KPI cards */
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 0 0 8px; }
+.kpi { background: #fff; border: 1px solid #e7dfc8; border-radius: 12px; padding: 16px 18px; }
+.kpi .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: #1e6b3a; }
+.kpi .value { font-size: 30px; font-weight: 800; color: #1e4d2e; line-height: 1.15; margin: 4px 0 2px; font-family: Georgia, serif; }
+.kpi .note { font-size: 13px; color: #6d675a; margin: 0; }
+.kpi.good { background: #eef6ec; border-color: #bcd8bd; }
+
+/* Layout */
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: #fff; border: 1px solid #e7dfc8; border-radius: 12px; padding: 18px 20px; margin-bottom: 18px; }
+.card h3 { margin-top: 0; }
+
+/* Charts (SVG drawn by main.js) */
+.chart { width: 100%; height: auto; display: block; }
+.chart .axis { stroke: #c9bfa4; stroke-width: 1; }
+.chart .grid { stroke: #efe9d6; stroke-width: 1; }
+.chart .tick { font-size: 11px; fill: #6d675a; font-family: "Segoe UI", system-ui, sans-serif; }
+.chart .bar { fill: #1e6b3a; }
+.chart .bar.alt { fill: #f2b544; }
+.chart .line { fill: none; stroke: #1e6b3a; stroke-width: 3; }
+.chart .line2 { fill: none; stroke: #c07f1a; stroke-width: 3; }
+.chart .area { fill: #1e6b3a; opacity: .10; }
+.chart .dot { fill: #1e4d2e; }
+.chart .vlabel { font-size: 12px; font-weight: 700; fill: #1e4d2e; font-family: "Segoe UI", system-ui, sans-serif; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: #5a564a; margin: 6px 0 0; }
+.legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #efe9d6; }
+th { font-size: 13px; text-transform: uppercase; letter-spacing: .5px; color: #5a564a; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:hover td { background: #f7f2e4; }
+td.over { color: #a83226; font-weight: 700; }
+td.under { color: #1e6b3a; font-weight: 700; }
+
+/* Progress bars */
+.progress { height: 12px; background: #eee7d2; border-radius: 6px; overflow: hidden; }
+.progress i { display: block; height: 100%; background: #1e6b3a; }
+.progress.amber i { background: #d99a1f; }
+.goal { margin-bottom: 20px; }
+.goal .goal-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.goal .goal-head b { font-size: 17px; color: #1e4d2e; }
+
+/* Controls and forms */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 0 0 14px; }
+.controls label { font-weight: 600; font-size: 14px; }
+input, select {
+  font: inherit; font-size: 15px; padding: 8px 10px;
+  border: 1px solid #c9bfa4; border-radius: 8px; background: #fff; color: #2c2a24;
+}
+input[type="range"] { accent-color: #1e6b3a; }
+button {
+  font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+  background: #1e6b3a; color: #fff; border: 0; border-radius: 8px; padding: 9px 16px;
+}
+button:hover { background: #17552e; }
+button.secondary { background: #fff; color: #1e6b3a; border: 1px solid #1e6b3a; }
+button.secondary:hover { background: #eef6ec; }
+button.small { padding: 5px 10px; font-size: 14px; }
+form.inline { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+form.inline label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 700; color: #5a564a; }
+.callout { background: #fdf3d7; border-left: 4px solid #d99a1f; border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 0 0 18px; }
+.callout p { margin: 0; }
+
+/* Footer */
+.foot { color: #6d675a; font-size: 13px; padding-top: 10px; padding-bottom: 34px; }
+.foot a { color: #1e6b3a; }
+
+@media (max-width: 720px) {
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .cols { grid-template-columns: 1fr; }
+  h1 { font-size: 25px; }
+  .kpi .value { font-size: 26px; }
+  .mainnav a { padding: 7px 9px; font-size: 14px; }
+}
+@media (max-width: 460px) {
+  .kpis { grid-template-columns: 1fr; }
+}
